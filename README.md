@@ -42,7 +42,9 @@ On Windows the app opens in your browser: to close it, go to Settings and press 
 
 ## Updates
 
-School Secretary tells you when a new version is out. On Windows, press **Update now** in the app. On Mac and Linux, press **Download**, unzip it and replace the old folder; your courses stay. You can also download the newest zip from [Releases](https://github.com/schoolsecretary/school-secretary/releases) at any time.
+School Secretary tells you when a new version is out the next time you open it. With computer alerts on, including the one for moved due dates, the running app can also tell you once while its page is closed. On Windows, press **Update now** in the app. On Mac and Linux, press **Download**, unzip it and replace the old folder; your courses stay. You can also download the newest zip from [Releases](https://github.com/schoolsecretary/school-secretary/releases) at any time.
+
+No update notice, and your app is on 1.1.32 or older (or you installed before mid-November)? Download again. Your courses stay.
 
 ## Privacy
 
