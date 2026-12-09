@@ -10,7 +10,7 @@ Your Brightspace deadlines, exams, classes and course files in one place, on you
 
 - School Secretary is free to download.
 - A 7-day trial of every feature starts by itself the first time you run it, once per computer. No card and no account. It never turns into a paid plan by itself.
-- Plans are not on sale yet, so the app stays open after the trial for now. Once plans are on sale, you will need one to keep using it.
+- After the trial you need a plan to keep using it: $4.99 a month, or $14.99 once for a 5-month pass. Checkout shows the currency and any tax before you pay. The monthly plan renews until you cancel; the pass is one payment and never renews. If your trial began before plans went on sale, you get 7 more days and the app shows the date.
 - No plan includes AI. Without your own AI key, Chat answers from your saved course data, not with AI. AI answers need your own AI account key, billed by your AI provider.
 
 ## Download
